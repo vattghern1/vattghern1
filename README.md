@@ -4,33 +4,40 @@ I'm a student working on personal and team software projects. I've built APIs fo
 
 ## Tech Stack
 
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-30363D?logo=openjdk&logoColor=F0A460)
-![Python](https://img.shields.io/badge/Python-30363D?logo=python&logoColor=FFD866)
-
-**Backend & data**
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-30363D?logo=springboot&logoColor=83D472)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-30363D?logo=springsecurity&logoColor=83D472)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-30363D)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30363D?logo=postgresql&logoColor=84B6F4)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-30363D?logo=apachekafka&logoColor=E6EDF3)
-
-**Infrastructure & tooling**
-
-![Linux](https://img.shields.io/badge/Linux-30363D?logo=linux&logoColor=FFD866)
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-30363D?logo=docker&logoColor=64B5F6)
-![Bash](https://img.shields.io/badge/Bash-30363D?logo=gnubash&logoColor=83D472)
-![Git](https://img.shields.io/badge/Git-30363D?logo=git&logoColor=F08878)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-30363D)
-![JUnit](https://img.shields.io/badge/JUnit-30363D?logo=junit5&logoColor=83D472)
-
-**Local AI**
-
-![Spring AI](https://img.shields.io/badge/Spring%20AI-30363D?logo=spring&logoColor=83D472)
-![Ollama](https://img.shields.io/badge/Ollama-30363D?logo=ollama&logoColor=E6EDF3)
-![RAG](https://img.shields.io/badge/RAG-30363D)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Backend &amp; data</strong><br>
+      <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-30363D?logo=springboot&amp;logoColor=83D472">
+      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-30363D?logo=postgresql&amp;logoColor=84B6F4"><br>
+      <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-30363D?logo=springsecurity&amp;logoColor=83D472">
+      <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-30363D"><br>
+      <img alt="Apache Kafka" src="https://img.shields.io/badge/Apache%20Kafka-30363D?logo=apachekafka&amp;logoColor=E6EDF3">
+    </td>
+    <td width="50%" valign="top">
+      <strong>Infrastructure &amp; tooling</strong><br>
+      <img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-30363D?logo=docker&amp;logoColor=64B5F6">
+      <img alt="Linux" src="https://img.shields.io/badge/Linux-30363D?logo=linux&amp;logoColor=FFD866"><br>
+      <img alt="Bash" src="https://img.shields.io/badge/Bash-30363D?logo=gnubash&amp;logoColor=83D472">
+      <img alt="Git" src="https://img.shields.io/badge/Git-30363D?logo=git&amp;logoColor=F08878"><br>
+      <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-30363D">
+      <img alt="JUnit" src="https://img.shields.io/badge/JUnit-30363D?logo=junit5&amp;logoColor=83D472">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Languages</strong><br>
+      <img alt="Java" src="https://img.shields.io/badge/Java-30363D?logo=openjdk&amp;logoColor=F0A460">
+      <img alt="Python" src="https://img.shields.io/badge/Python-30363D?logo=python&amp;logoColor=FFD866">
+    </td>
+    <td width="50%" valign="top">
+      <strong>Local AI</strong><br>
+      <img alt="Spring AI" src="https://img.shields.io/badge/Spring%20AI-30363D?logo=spring&amp;logoColor=83D472">
+      <img alt="Ollama" src="https://img.shields.io/badge/Ollama-30363D?logo=ollama&amp;logoColor=E6EDF3">
+      <img alt="RAG" src="https://img.shields.io/badge/RAG-30363D">
+    </td>
+  </tr>
+</table>
 
 ## Projects
 
