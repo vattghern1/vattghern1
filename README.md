@@ -8,33 +8,33 @@ I'm a student working on personal and team software projects. I've built APIs fo
   <tr>
     <td width="400" align="center" valign="top">
       <strong>Backend &amp; data</strong><br><br>
-      <img height="28" alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-30363D?logo=springboot&amp;logoColor=83D472">
-      <img height="28" alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-30363D?logo=springsecurity&amp;logoColor=83D472"><br>
-      <img height="28" alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-30363D">
-      <img height="28" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-30363D?logo=postgresql&amp;logoColor=84B6F4">
-      <img height="28" alt="Apache Kafka" src="https://img.shields.io/badge/Apache%20Kafka-30363D?logo=apachekafka&amp;logoColor=E6EDF3">
+      <img width="130" height="28" alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-30363D?logo=springboot&amp;logoColor=83D472">
+      <img width="158" height="28" alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-30363D?logo=springsecurity&amp;logoColor=83D472"><br>
+      <img width="94" height="28" alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-30363D">
+      <img width="127" height="28" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-30363D?logo=postgresql&amp;logoColor=84B6F4">
+      <img width="144" height="28" alt="Apache Kafka" src="https://img.shields.io/badge/Apache%20Kafka-30363D?logo=apachekafka&amp;logoColor=E6EDF3">
     </td>
     <td width="400" align="center" valign="top">
       <strong>Infrastructure &amp; tooling</strong><br><br>
-      <img height="28" alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-30363D?logo=docker&amp;logoColor=64B5F6">
-      <img height="28" alt="Linux" src="https://img.shields.io/badge/Linux-30363D?logo=linux&amp;logoColor=FFD866">
-      <img height="28" alt="Bash" src="https://img.shields.io/badge/Bash-30363D?logo=gnubash&amp;logoColor=83D472"><br>
-      <img height="28" alt="Git" src="https://img.shields.io/badge/Git-30363D?logo=git&amp;logoColor=F08878">
-      <img height="28" alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-30363D">
-      <img height="28" alt="JUnit" src="https://img.shields.io/badge/JUnit-30363D?logo=junit5&amp;logoColor=83D472">
+      <img width="169" height="28" alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-30363D?logo=docker&amp;logoColor=64B5F6">
+      <img width="80" height="28" alt="Linux" src="https://img.shields.io/badge/Linux-30363D?logo=linux&amp;logoColor=FFD866">
+      <img width="77" height="28" alt="Bash" src="https://img.shields.io/badge/Bash-30363D?logo=gnubash&amp;logoColor=83D472"><br>
+      <img width="60" height="28" alt="Git" src="https://img.shields.io/badge/Git-30363D?logo=git&amp;logoColor=F08878">
+      <img width="60" height="28" alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-30363D">
+      <img width="77" height="28" alt="JUnit" src="https://img.shields.io/badge/JUnit-30363D?logo=junit5&amp;logoColor=83D472">
     </td>
   </tr>
   <tr>
     <td width="400" align="center" valign="top">
       <strong>Languages</strong><br><br>
-      <img height="28" alt="Java" src="https://img.shields.io/badge/Java-30363D?logo=openjdk&amp;logoColor=F0A460">
-      <img height="28" alt="Python" src="https://img.shields.io/badge/Python-30363D?logo=python&amp;logoColor=FFD866">
+      <img width="74" height="28" alt="Java" src="https://img.shields.io/badge/Java-30363D?logo=openjdk&amp;logoColor=F0A460">
+      <img width="94" height="28" alt="Python" src="https://img.shields.io/badge/Python-30363D?logo=python&amp;logoColor=FFD866">
     </td>
     <td width="400" align="center" valign="top">
       <strong>Local AI</strong><br><br>
-      <img height="28" alt="Spring AI" src="https://img.shields.io/badge/Spring%20AI-30363D?logo=spring&amp;logoColor=83D472">
-      <img height="28" alt="Ollama" src="https://img.shields.io/badge/Ollama-30363D?logo=ollama&amp;logoColor=E6EDF3">
-      <img height="28" alt="RAG" src="https://img.shields.io/badge/RAG-30363D">
+      <img width="111" height="28" alt="Spring AI" src="https://img.shields.io/badge/Spring%20AI-30363D?logo=spring&amp;logoColor=83D472">
+      <img width="94" height="28" alt="Ollama" src="https://img.shields.io/badge/Ollama-30363D?logo=ollama&amp;logoColor=E6EDF3">
+      <img width="46" height="28" alt="RAG" src="https://img.shields.io/badge/RAG-30363D">
     </td>
   </tr>
 </table>
